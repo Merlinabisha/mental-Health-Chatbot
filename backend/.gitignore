@@ -1,0 +1,16 @@
+_pycache
+.env
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.sqlite3
+
+# Ignore virtual environment directories
+venv/
+
+# Ignore log files
+*.log
+
+
+            
